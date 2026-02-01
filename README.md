@@ -15,6 +15,14 @@ A game is considered:
 - **Successful (1)** → Positive reviews > Negative reviews  
 - **Not Successful (0)** → Otherwise
 
+
+The dataset (`games.csv`) is not included in the repository due to GitHub file size limits.
+
+You can download the dataset from:
+- [Kaggle / public Steam dataset source](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)
+
+After downloading, **rename the CSV file to `games.csv`** and place it in the **project root directory** before running the application.
+
 ---
 
 ## 🎯 Problem Statement
